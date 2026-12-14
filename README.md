@@ -28,6 +28,14 @@ Use ChatGPT, Claude, Gemini & Perplexity directly inside your coding tools — t
 
 ---
 
+> **Credit and origin**
+>
+> This repository is my copy of **Proxima v4.1.0**, written by [Zen4-bit](https://github.com/Zen4-bit/Proxima).
+> I use it as a learning project. I did not write the original code.
+> The original licence applies: personal, non-commercial use only. See [NOTICE.md](NOTICE.md) and [LICENSE](LICENSE).
+
+---
+
 ## Demo
 
 **App Demo · CLI · Webhook Live Chat & Battle · Application Overview**
